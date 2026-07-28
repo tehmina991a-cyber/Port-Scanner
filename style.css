@@ -1,0 +1,206 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+display:flex;
+background:#0f172a;
+color:white;
+}
+
+.sidebar{
+width:220px;
+height:100vh;
+background:#111827;
+padding:30px;
+}
+
+.sidebar h2{
+margin-bottom:40px;
+color:#22c55e;
+}
+
+.sidebar ul{
+list-style:none;
+}
+
+.sidebar li{
+padding:15px;
+margin-bottom:10px;
+background:#1e293b;
+border-radius:8px;
+cursor:pointer;
+}
+
+.sidebar .active,
+.sidebar li:hover{
+background:#22c55e;
+}
+
+.main{
+flex:1;
+padding:30px;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+margin-bottom:30px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+
+.card{
+padding:25px;
+border-radius:12px;
+text-align:center;
+}
+
+.green{
+background:#16a34a;
+}
+
+.blue{
+background:#2563eb;
+}
+
+.red{
+background:#dc2626;
+}
+
+.scan-box{
+margin-top:30px;
+background:#1e293b;
+padding:25px;
+border-radius:12px;
+}
+
+.scan-box input{
+width:100%;
+padding:12px;
+margin:10px 0;
+border:none;
+border-radius:6px;
+background:#334155;
+color:white;
+}
+
+.scan-box button{
+padding:12px 30px;
+background:#22c55e;
+border:none;
+color:white;
+font-size:16px;
+border-radius:6px;
+cursor:pointer;
+}
+
+.scan-box button:hover{
+background:#15803d;
+}
+
+.terminal{
+margin-top:30px;
+background:black;
+color:#00ff00;
+padding:20px;
+border-radius:10px;
+height:250px;
+overflow:auto;
+}
+
+pre{
+white-space:pre-wrap;
+}
+.sidebar a{
+    color:white;
+    text-decoration:none;
+    display:block;
+    padding:15px;
+}
+
+.sidebar a:hover{
+    color:#22c55e;
+}
+.sidebar a{
+color:white;
+text-decoration:none;
+display:block;
+}
+
+.sidebar li{
+padding:15px;
+margin:10px 0;
+border-radius:8px;
+background:#1e293b;
+transition:.3s;
+}
+
+.sidebar li:hover{
+background:#22c55e;
+}
+
+.active{
+background:#22c55e !important;
+}
+
+.report-table{
+width:100%;
+border-collapse:collapse;
+background:#1e293b;
+border-radius:10px;
+overflow:hidden;
+}
+
+.report-table th{
+background:#22c55e;
+padding:15px;
+}
+
+.report-table td{
+padding:15px;
+border-bottom:1px solid #334155;
+text-align:center;
+}
+
+.success{
+color:#22c55e;
+font-weight:bold;
+}
+.card{
+    background:#1e293b;
+    padding:25px;
+    border-radius:12px;
+    margin-top:20px;
+}
+
+.card h2{
+    color:#22c55e;
+    margin-bottom:10px;
+}
+
+.card p{
+    margin:8px 0;
+    color:white;
+}
+
+button{
+    padding:12px 25px;
+    background:#22c55e;
+    border:none;
+    border-radius:6px;
+    color:white;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    background:#15803d;
+}
